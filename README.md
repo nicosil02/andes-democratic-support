@@ -24,22 +24,22 @@ Run every script from the repository root, in this order. Scripts 04 and 05 crea
 | `R/05_lca.R` | Latent class models with 1–5 classes | Table 1 |
 | `R/dos_pasos_base.R` | Shared code: data, second-step likelihood, marginal effects (sourced by later scripts) | — |
 | `R/06_diagnostico_predictores.R` | Quick diagnostics used to select predictors | — |
-| `R/07_dos_pasos.R` | Final two-step model, class profiles, blocks, marginal effects | Tables 3, A2, A4, A6 |
-| `R/08_robustez_pais.R` | Full model by country | Figure 7, Table A5 |
-| `R/09_noubica_sin_interes.R` | Non-placement with and without interest (H4) | Table A8 |
-| `R/10_resultados_inesperados.R` | Class and corruption effects as blocks are added | Table A7 |
+| `R/07_dos_pasos.R` | Final two-step model, class profiles, blocks, marginal effects | Tables 3, A2 |
+| `R/08_robustez_pais.R` | Full model by country | Figure 7 |
+| `R/09_noubica_sin_interes.R` | Non-placement with and without interest (H4) | Table A6 |
+| `R/10_resultados_inesperados.R` | Class and corruption effects as blocks are added | Table A5 |
 | `R/11_figuras.R` | Figures of the article | Figures 2–7 |
 | `R/12_descriptivos.R` | Descriptive statistics | Table A3 |
 | `R/13_contexto_region.R` | Andes versus the rest of Latin America | Figure A1 |
 | `R/14_eiu_cultura.R` | EIU political culture scores | Figure 1 |
 | `R/15_contexto_paises.R` | Support and satisfaction by country and wave | Appendix, section D |
-| `R/16_coeficientes.R` | Odds ratios, Wald tests and country latent class models | Tables A9–A10 |
-| `R/17_estilo_respuesta.R` | Evaluations entered as categories | Table A11 |
-| `R/18_bootstrap.R` | Bootstrap of both steps (200 resamples, slow) | Table A13 |
-| `R/19_extremos.R` | Control for answering style | Table A12 |
-| `R/20_escala_unica.R` | Single-scale (stereotype) test (slow) | Table A15 |
-| `R/21_perdidos.R` | Respondents dropped for missing predictors | Table A14 |
-| `R/22_ajuste.R` | Fit statistics of the full and satisfaction models | Table A9 |
+| `R/16_coeficientes.R` | Odds ratios, Wald tests and country latent class models | Tables A4, A7 |
+| `R/17_estilo_respuesta.R` | Evaluations entered as categories | Table A8 |
+| `R/18_bootstrap.R` | Bootstrap of both steps (200 resamples, slow) | Table A10 |
+| `R/19_extremos.R` | Control for answering style | Table A9 |
+| `R/20_escala_unica.R` | Single-scale (stereotype) test (slow) | Table A12 |
+| `R/21_perdidos.R` | Respondents dropped for missing predictors | Table A11 |
+| `R/22_ajuste.R` | Fit statistics of the full and satisfaction models | Table A4 |
 
 `output/` holds the tables (CSV) and figures (PNG) produced by these scripts. Code comments are in Spanish.
 
