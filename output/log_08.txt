@@ -1,0 +1,172 @@
+Alfa de Cronbach instituciones representativas: 0.72 
+N = 12579 
+     pais    N                                   contraste       clase   AME
+  Bolivia 3017                       Educacion (min a max)   Democrata  21.3
+  Bolivia 3017                       Educacion (min a max) Ambivalente  -6.1
+  Bolivia 3017                       Educacion (min a max) Indiferente -15.6
+  Bolivia 3017         Interes en la politica (nada a muy)   Democrata  12.0
+  Bolivia 3017         Interes en la politica (nada a muy) Ambivalente  -6.5
+  Bolivia 3017         Interes en la politica (nada a muy) Indiferente  -5.6
+  Bolivia 3017                       No se ubica vs centro   Democrata  -0.1
+  Bolivia 3017                       No se ubica vs centro Ambivalente   3.4
+  Bolivia 3017                       No se ubica vs centro Indiferente  -3.8
+  Bolivia 3017             Economia (muy mala a muy buena)   Democrata  -8.0
+  Bolivia 3017             Economia (muy mala a muy buena) Ambivalente  11.2
+  Bolivia 3017             Economia (muy mala a muy buena) Indiferente  -3.0
+  Bolivia 3017     Avance contra corrupcion (nada a mucho)   Democrata -13.5
+  Bolivia 3017     Avance contra corrupcion (nada a mucho) Ambivalente   5.2
+  Bolivia 3017     Avance contra corrupcion (nada a mucho) Indiferente   8.1
+  Bolivia 3017 Confianza inst. representativas (min a max)   Democrata  18.9
+  Bolivia 3017 Confianza inst. representativas (min a max) Ambivalente   2.3
+  Bolivia 3017 Confianza inst. representativas (min a max) Indiferente -20.9
+  Bolivia 3017                       Aprueba al presidente   Democrata  -3.0
+  Bolivia 3017                       Aprueba al presidente Ambivalente   4.5
+  Bolivia 3017                       Aprueba al presidente Indiferente  -2.0
+ Colombia 3088                       Educacion (min a max)   Democrata  32.5
+ Colombia 3088                       Educacion (min a max) Ambivalente  -9.4
+ Colombia 3088                       Educacion (min a max) Indiferente -22.9
+ Colombia 3088         Interes en la politica (nada a muy)   Democrata  31.2
+ Colombia 3088         Interes en la politica (nada a muy) Ambivalente -11.8
+ Colombia 3088         Interes en la politica (nada a muy) Indiferente -19.7
+ Colombia 3088                       No se ubica vs centro   Democrata  -2.6
+ Colombia 3088                       No se ubica vs centro Ambivalente   3.3
+ Colombia 3088                       No se ubica vs centro Indiferente  -1.2
+ Colombia 3088             Economia (muy mala a muy buena)   Democrata  -6.4
+ Colombia 3088             Economia (muy mala a muy buena) Ambivalente   9.5
+ Colombia 3088             Economia (muy mala a muy buena) Indiferente  -3.2
+ Colombia 3088     Avance contra corrupcion (nada a mucho)   Democrata -16.2
+ Colombia 3088     Avance contra corrupcion (nada a mucho) Ambivalente   7.8
+ Colombia 3088     Avance contra corrupcion (nada a mucho) Indiferente   8.4
+ Colombia 3088 Confianza inst. representativas (min a max)   Democrata   5.1
+ Colombia 3088 Confianza inst. representativas (min a max) Ambivalente  17.1
+ Colombia 3088 Confianza inst. representativas (min a max) Indiferente -22.4
+ Colombia 3088                       Aprueba al presidente   Democrata   7.2
+ Colombia 3088                       Aprueba al presidente Ambivalente   2.9
+ Colombia 3088                       Aprueba al presidente Indiferente -10.2
+  Ecuador 3249                       Educacion (min a max)   Democrata  15.5
+  Ecuador 3249                       Educacion (min a max) Ambivalente  -3.9
+  Ecuador 3249                       Educacion (min a max) Indiferente -12.0
+  Ecuador 3249         Interes en la politica (nada a muy)   Democrata  15.4
+  Ecuador 3249         Interes en la politica (nada a muy) Ambivalente  -4.5
+  Ecuador 3249         Interes en la politica (nada a muy) Indiferente -11.4
+  Ecuador 3249                       No se ubica vs centro   Democrata   0.8
+  Ecuador 3249                       No se ubica vs centro Ambivalente  -9.1
+  Ecuador 3249                       No se ubica vs centro Indiferente   8.1
+  Ecuador 3249             Economia (muy mala a muy buena)   Democrata   1.1
+  Ecuador 3249             Economia (muy mala a muy buena) Ambivalente   8.5
+  Ecuador 3249             Economia (muy mala a muy buena) Indiferente  -9.6
+  Ecuador 3249     Avance contra corrupcion (nada a mucho)   Democrata  -2.2
+  Ecuador 3249     Avance contra corrupcion (nada a mucho) Ambivalente   2.1
+  Ecuador 3249     Avance contra corrupcion (nada a mucho) Indiferente   0.4
+  Ecuador 3249 Confianza inst. representativas (min a max)   Democrata   0.8
+  Ecuador 3249 Confianza inst. representativas (min a max) Ambivalente  26.7
+  Ecuador 3249 Confianza inst. representativas (min a max) Indiferente -28.3
+  Ecuador 3249                       Aprueba al presidente   Democrata   7.1
+  Ecuador 3249                       Aprueba al presidente Ambivalente   3.2
+  Ecuador 3249                       Aprueba al presidente Indiferente -10.6
+     Peru 3225                       Educacion (min a max)   Democrata  14.6
+     Peru 3225                       Educacion (min a max) Ambivalente  -6.4
+     Peru 3225                       Educacion (min a max) Indiferente  -8.5
+     Peru 3225         Interes en la politica (nada a muy)   Democrata  23.5
+     Peru 3225         Interes en la politica (nada a muy) Ambivalente -11.2
+     Peru 3225         Interes en la politica (nada a muy) Indiferente -12.3
+     Peru 3225                       No se ubica vs centro   Democrata   4.1
+     Peru 3225                       No se ubica vs centro Ambivalente   0.0
+     Peru 3225                       No se ubica vs centro Indiferente  -4.3
+     Peru 3225             Economia (muy mala a muy buena)   Democrata  -6.8
+     Peru 3225             Economia (muy mala a muy buena) Ambivalente  20.3
+     Peru 3225             Economia (muy mala a muy buena) Indiferente -13.5
+     Peru 3225     Avance contra corrupcion (nada a mucho)   Democrata  -1.0
+     Peru 3225     Avance contra corrupcion (nada a mucho) Ambivalente  -1.5
+     Peru 3225     Avance contra corrupcion (nada a mucho) Indiferente   2.0
+     Peru 3225 Confianza inst. representativas (min a max)   Democrata  12.5
+     Peru 3225 Confianza inst. representativas (min a max) Ambivalente  -2.0
+     Peru 3225 Confianza inst. representativas (min a max) Indiferente -10.2
+     Peru 3225                       Aprueba al presidente   Democrata   9.9
+     Peru 3225                       Aprueba al presidente Ambivalente  -2.2
+     Peru 3225                       Aprueba al presidente Indiferente  -7.8
+    li    ls
+  13.9  28.8
+ -15.6   5.2
+ -22.0  -9.0
+   5.0  19.1
+ -15.4   1.9
+ -10.8   0.3
+  -6.8   8.6
+  -5.9  12.8
+  -8.9   2.7
+ -17.8   2.2
+  -2.7  24.3
+ -11.7   5.7
+ -19.4  -6.2
+  -3.9  13.6
+   2.3  14.7
+   6.6  31.7
+ -10.6  14.5
+ -26.1 -14.3
+  -8.0   2.1
+  -1.9  11.4
+  -6.0   2.8
+  26.1  38.3
+ -18.8   1.6
+ -32.3 -14.5
+  25.4  38.7
+ -20.5  -4.0
+ -25.5 -12.8
+  -9.9   6.2
+  -7.3  13.7
+  -8.5   7.5
+ -17.4   4.8
+  -3.5  22.0
+ -12.1   7.9
+ -21.9 -10.3
+  -0.6  14.9
+   2.7  15.5
+  -6.3  17.2
+   3.7  31.0
+ -29.4 -12.6
+   1.9  12.8
+  -3.4   9.6
+ -14.3  -5.6
+   9.9  21.7
+ -13.4   7.1
+ -20.7  -3.4
+   9.6  22.3
+ -12.7   5.3
+ -17.8  -5.2
+  -4.7   6.5
+ -16.1  -1.9
+   2.5  14.6
+  -7.5  10.0
+  -5.3  22.9
+ -18.2   1.1
+  -7.0   2.3
+  -5.3   9.3
+  -5.7   6.1
+  -7.7  11.2
+  14.3  38.0
+ -35.8 -18.2
+   2.6  11.9
+  -3.1  10.1
+ -16.1  -5.6
+   9.3  20.5
+ -14.8   3.4
+ -16.0  -2.2
+  16.3  30.1
+ -19.4  -2.6
+ -18.2  -7.2
+  -3.6  12.8
+ -10.1   9.4
+  -9.8   2.5
+ -16.5   2.9
+   8.6  33.2
+ -22.3  -4.9
+  -6.2   4.5
+  -8.8   5.7
+  -3.1   8.1
+   0.6  25.5
+ -16.4  10.7
+ -18.5  -0.2
+   4.4  16.0
+ -11.2   6.2
+ -12.7  -1.5

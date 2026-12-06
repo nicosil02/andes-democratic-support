@@ -1,0 +1,8 @@
+# Latinobarómetro microdata cannot be redistributed
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+*.rds
+.Rhistory
+.RData

@@ -1,0 +1,17 @@
+"var","mean","sd"
+"Education (0-1)",0.62,0.28
+"Subjective social class (0-1)",0.38,0.23
+"Woman",0.49,0.5
+"Interest in politics (0-1)",0.34,0.32
+"Economy (0-1)",0.37,0.22
+"Country progressing (0-1)",0.42,0.32
+"Progress against corruption (0-1)",0.33,0.34
+"Trust in representative institutions (0-1)",0.23,0.21
+"Approves of the president",0.29,0.45
+"Age 16-29",0.36,NA
+"Age 30-59",0.5,NA
+"Age 60+",0.14,NA
+"Ideology: Centro",0.45,NA
+"Ideology: Izquierda",0.22,NA
+"Ideology: Derecha",0.23,NA
+"Ideology: No se ubica",0.11,NA
