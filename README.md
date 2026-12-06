@@ -32,7 +32,7 @@ Run every script from the repository root, in this order. Scripts 04 and 05 crea
 | `R/12_descriptivos.R` | Descriptive statistics | Table A3 |
 | `R/13_contexto_region.R` | Andes versus the rest of Latin America | Figure A1 |
 | `R/14_eiu_cultura.R` | EIU political culture scores | Figure 1 |
-| `R/15_contexto_paises.R` | Support and satisfaction by country and wave | Appendix, section D |
+| `R/15_contexto_paises.R` | Support and satisfaction by country and wave | Figures cited in "The Andean Context" |
 | `R/16_coeficientes.R` | Odds ratios, Wald tests and country latent class models | Tables A4, A7 |
 | `R/17_estilo_respuesta.R` | Evaluations entered as categories | Table A8 |
 | `R/18_bootstrap.R` | Bootstrap of both steps (200 resamples, slow) | Table A10 |
