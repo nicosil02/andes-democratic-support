@@ -39,6 +39,7 @@ Run every script from the repository root, in this order. Scripts 04 and 05 crea
 | `R/19_extremos.R` | Control for answering style | Table A12 |
 | `R/20_escala_unica.R` | Single-scale (stereotype) test (slow) | Table A15 |
 | `R/21_perdidos.R` | Respondents dropped for missing predictors | Table A14 |
+| `R/22_ajuste.R` | Fit statistics of the full and satisfaction models | Table A9 |
 
 `output/` holds the tables (CSV) and figures (PNG) produced by these scripts. Code comments are in Spanish.
 
