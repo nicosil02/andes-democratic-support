@@ -107,9 +107,11 @@ ep <- largo(cp) |> filter(contraste %in% c("Educacion (min a max)", "Interes en 
 f4 <- ggplot(ep, aes(OR, var, colour = pais, shape = pais, group = factor(pais, rev(sort(unique(pais)))))) +
   geom_vline(xintercept = 1, colour = "grey50") +
   geom_pointrange(aes(xmin = li, xmax = ls), size = 0.4, position = position_dodge(width = 0.7)) +
-  facet_wrap(~ tipo) + ejeOR + scale_y_discrete(NULL) +
+  geom_text(aes(x = 9, label = sprintf("%.2f", OR)), position = position_dodge(width = 0.7), hjust = 1, size = 2.5,
+            family = "serif", show.legend = FALSE) +
+  facet_wrap(~ tipo) + ejeOR + coord_cartesian(xlim = c(min(ep$li), 9)) + scale_y_discrete(NULL) +
   scale_colour_manual(values = c(Bolivia = "#00703C", Colombia = "#E0A800", Ecuador = "#034EA2", Peru = "#D91023")) +
   scale_shape_manual(values = c(Bolivia = 16, Colombia = 17, Ecuador = 15, Peru = 18)) +
   tema
-guarda(f4, "fig4_paises.png", 6.5, 4.4)
+guarda(f4, "fig4_paises.png", 6.5, 5.4)
 cat("ok\n")

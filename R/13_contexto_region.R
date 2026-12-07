@@ -26,7 +26,9 @@ print(res |> tidyr::pivot_wider(names_from = grupo, values_from = p), n = 9)
 tema <- theme_minimal(base_size = 10, base_family = "serif") +
   theme(panel.grid.minor = element_blank(), legend.position = "bottom", legend.title = element_blank(),
         strip.text = element_text(face = "bold", hjust = 0))
+res <- res |> group_by(anio, indicador) |> mutate(arriba = p == max(p)) |> ungroup()   # rotulo encima de la linea mas alta
 fa <- ggplot(res, aes(anio, p, colour = grupo, shape = grupo)) + geom_line() + geom_point(size = 2) +
+  geom_text(aes(label = round(p), vjust = ifelse(arriba, -0.9, 1.9)), size = 2.8, family = "serif", show.legend = FALSE) +
   facet_wrap(~ indicador, nrow = 1) +
   scale_x_continuous(NULL, breaks = c(2020, 2023, 2024)) +
   scale_y_continuous("Share of respondents (%)", limits = c(0, 70), breaks = seq(0, 70, 10)) +
